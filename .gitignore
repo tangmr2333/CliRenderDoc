@@ -1,0 +1,38 @@
+# Captures and output
+captures/
+
+# Large binaries - RenderDoc installers
+*.zip
+*.msi
+
+# Shared libraries and DLLs
+*.so
+*.dll
+
+# Compiled binaries (keep source, not output)
+rdoc_trigger
+
+# RenderDoc installation files
+rdoc114/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
