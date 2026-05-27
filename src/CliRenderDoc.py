@@ -72,7 +72,8 @@ RENDERDOC_PKG_ARM32   = "org.renderdoc.renderdoccmd.arm32"
 # NOT a TCP port. This is why we use a native binary on device.
 RENDERDOC_TARGET_PORT = 38920
 
-CAPTURE_OUTPUT_DIR    = Path(r"D:\Develop\CliRenderDoc\captures")
+PROJECT_ROOT          = Path(__file__).resolve().parent.parent
+CAPTURE_OUTPUT_DIR    = PROJECT_ROOT / "captures"
 
 # Actual capture location on device (RenderDoc writes here):
 DEVICE_CAPTURE_DIRS   = [
@@ -83,7 +84,7 @@ DEVICE_CAPTURE_DIRS   = [
 ]
 
 # Path to the native trigger binary (must be cross-compiled for ARM64)
-NATIVE_TRIGGER_LOCAL  = Path(r"D:\Develop\CliRenderDoc\rdoc_trigger")
+NATIVE_TRIGGER_LOCAL  = PROJECT_ROOT / "bin" / "android" / "rdoc_trigger"
 NATIVE_TRIGGER_DEVICE = "/data/local/tmp/rdoc_trigger"
 
 NUM_FRAMES            = 1

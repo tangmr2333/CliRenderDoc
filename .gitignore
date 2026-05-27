@@ -1,19 +1,19 @@
-# Captures and output
+# ──────────────────────────────────────────────────────────────────────
+# CliRenderDoc - Project .gitignore
+# ──────────────────────────────────────────────────────────────────────
+
+# Output / Artifacts
 captures/
 
-# Large binaries - RenderDoc installers
-*.zip
-*.msi
+# Vendor binaries (large, downloaded separately)
+vendor/renderdoc/*.zip
+vendor/renderdoc/*.msi
+vendor/renderdoc/*.so
+vendor/renderdoc/*.dll
+vendor/renderdoc/rdoc114/
 
-# Shared libraries and DLLs
-*.so
-*.dll
-
-# Compiled binaries (keep source, not output)
-rdoc_trigger
-
-# RenderDoc installation files
-rdoc114/
+# Compiled binaries (reproducible from source)
+bin/
 
 # Python
 __pycache__/
@@ -24,15 +24,17 @@ __pycache__/
 dist/
 build/
 *.egg
+.venv/
+venv/
 
-# IDE
+# IDE / Editor
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 Desktop.ini
